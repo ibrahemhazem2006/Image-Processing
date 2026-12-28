@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Contact: demo@example.com",
+    "box": [
+      20,
+      30,
+      350,
+      60
+    ],
+    "confidence": 0.97
+  },
+  {
+    "text": "Cairo",
+    "box": [
+      20,
+      80,
+      120,
+      110
+    ],
+    "confidence": 0.96
+  },
+  {
+    "text": "01012345678",
+    "box": [
+      20,
+      130,
+      230,
+      160
+    ],
+    "confidence": 0.95
+  }
+]

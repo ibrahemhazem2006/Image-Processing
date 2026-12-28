@@ -1,0 +1,406 @@
+:root {
+    color-scheme: dark;
+    font-family: system-ui, sans-serif;
+    color: #edf6ff;
+    background: #080d1a;
+    --cyan: #67e8f9;
+    --muted: #a6b8d0;
+    --border: #2b3b57;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button,
+input[type="text"],
+select {
+    min-height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: inherit;
+    background: #111b30;
+    padding: 0.55rem 0.85rem;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    border-color: var(--cyan);
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 3px;
+}
+
+#interface {
+    min-height: 100dvh;
+    background:
+        radial-gradient(ellipse at 50% 25%, #18284e 0, transparent 56%),
+        radial-gradient(ellipse at 100% 95%, #211532 0, transparent 42%),
+        #080d1a;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.8rem clamp(1rem, 4vw, 3rem);
+    border-bottom: 1px solid #243450;
+    background: #090f20;
+}
+
+.brand,
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.toolbar {
+    flex-wrap: wrap;
+}
+
+.brand strong {
+    font-size: 1.25rem;
+}
+
+.brand strong span,
+legend {
+    color: var(--cyan);
+}
+
+.brand small {
+    display: block;
+    color: var(--muted);
+    margin-top: 0.15rem;
+}
+
+.brand-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    color: var(--cyan);
+    border: 1px solid #345780;
+    background: #162746;
+    font-size: 2rem;
+}
+
+#connection {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+#connection[data-state="online"] {
+    color: #81efd1;
+}
+
+#connection[data-state="offline"] {
+    color: #ffb7bf;
+}
+
+#settings-toggle {
+    min-width: 44px;
+    font-size: 1.25rem;
+}
+
+main {
+    display: grid;
+    gap: clamp(0.75rem, 3vh, 2rem);
+    width: min(100%, 850px);
+    margin: auto;
+    padding: clamp(0.75rem, 3vh, 2rem) 1rem 1rem;
+}
+
+.assistant {
+    text-align: center;
+}
+
+.portrait {
+    display: grid;
+    place-items: center;
+    height: clamp(135px, 42dvh, 410px);
+    background: radial-gradient(ellipse closest-side, #304c7c, transparent);
+}
+
+.portrait img {
+    height: 100%;
+    width: 100%;
+    min-height: 0;
+    object-fit: contain;
+}
+
+h1 {
+    margin: 0.75rem 0 0.4rem;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+}
+
+#status {
+    margin: 0;
+    min-height: 1.5em;
+    color: var(--cyan);
+    overflow-wrap: anywhere;
+}
+
+#status[data-state="error"],
+#status[data-state="disconnected"] {
+    color: #ffb7bf;
+}
+
+.command-panel {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: #0d1629;
+}
+
+.mic-control {
+    display: grid;
+    justify-items: center;
+    gap: 0.5rem;
+    text-align: center;
+}
+
+#mic {
+    display: grid;
+    place-items: center;
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    color: #051324;
+    background: linear-gradient(145deg, #75ebf8, #4198ff);
+    border-color: #9bdeff;
+}
+
+#mic svg {
+    width: 30px;
+}
+
+#mic[aria-pressed="true"] {
+    background: #d6aaff;
+    border-color: #ead3ff;
+}
+
+#listening,
+label {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+#command-form {
+    display: grid;
+    gap: 0.5rem;
+    min-width: 0;
+}
+
+.command-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.primary {
+    color: #071423;
+    background: #72cfff;
+    font-weight: 650;
+}
+
+dialog {
+    width: min(460px, calc(100% - 2rem));
+    max-height: calc(100dvh - 2rem);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: #0d1629;
+    color: inherit;
+}
+
+dialog::backdrop {
+    background: #000a;
+}
+
+.dialog-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+h2 {
+    margin: 0;
+}
+
+fieldset {
+    margin: 0 0 1rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+fieldset label,
+fieldset select,
+input[type="range"] {
+    display: block;
+    width: 100%;
+    margin: 0.35rem 0;
+}
+
+#size-value {
+    float: right;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    gap: 0.5rem;
+}
+
+.hint {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+body.hologram-active {
+    background: #000;
+    overflow: hidden;
+}
+
+#hologram {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: #000;
+}
+
+#hologram:focus-visible {
+    outline: none;
+}
+
+.cross {
+    width: min(100vw, 100dvh);
+    aspect-ratio: 1;
+    display: grid;
+    grid-template: 2fr 1fr 2fr / 2fr 1fr 2fr;
+    --image-size: 0.8;
+    --offset: 0deg;
+    --mirror: 1;
+}
+
+.view {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    min-height: 0;
+}
+
+.north {
+    grid-area: 1 / 2;
+    --angle: 180deg;
+}
+
+.east {
+    grid-area: 2 / 3;
+    --angle: -90deg;
+}
+
+.south {
+    grid-area: 3 / 2;
+    --angle: 0deg;
+}
+
+.west {
+    grid-area: 2 / 1;
+    --angle: 90deg;
+}
+
+.view img {
+    width: min(20vw, 20dvh);
+    height: min(20vw, 20dvh);
+    object-fit: contain;
+}
+.reflection {
+    width: min(30vw, 30dvh);
+    text-align: center;
+    color: white;
+    font-size: clamp(9px, 2vmin, 18px);
+    transform: rotate(calc(var(--angle) + var(--offset))) scale(var(--image-size)) scaleX(var(--mirror));
+}
+
+@media (max-width: 480px) {
+    .command-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .command-actions {
+        justify-content: flex-start;
+    }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+    main {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
+.reflection span { display: block; overflow-wrap: anywhere; }
+#conversation{max-height:150px;overflow:auto;margin-top:12px;padding:8px 12px;border:1px solid rgba(120,180,220,.22);border-radius:10px;text-align:start}#conversation p{margin:5px 0;line-height:1.5}#audio-input{max-width:220px}#mic[aria-pressed="true"]{animation:mic-pulse 1.2s infinite}@keyframes mic-pulse{50%{box-shadow:0 0 0 12px rgba(32,201,151,.12),0 0 28px rgba(32,201,151,.55)}}
+
+
+/* Single-view presentation: original image, independent calibration and motion. */
+#hologram .cross { position:relative; width:100vw; height:100dvh; aspect-ratio:auto; display:grid; grid-template:1fr / 1fr; --image-size:.95; }
+#hologram .view {grid-area:1/1; width:100%; height:100%;}
+#hologram .reflection {width:min(96vw,96dvh); height:min(96vw,96dvh); display:grid; place-items:center; transform:rotate(var(--offset)) scale(var(--image-size)) scaleX(var(--mirror));}
+#hologram .view img {width:100%; height:100%; object-fit:contain; animation:float 4s ease-in-out infinite;}
+#hologram[data-voice="wake_detected"] img {animation:greet .65s ease-in-out 2;}
+#hologram[data-voice="listening"] img {animation:listen 1.4s ease-in-out infinite;}
+#hologram[data-voice="processing"] img, #hologram[data-voice="executing"] img {animation:think 1.5s ease-in-out infinite;}
+#hologram[data-scan="started"][data-voice="standby"] img {animation:scan 2s ease-in-out infinite;}
+#hologram[data-voice="speaking"] img {animation:speak .55s ease-in-out infinite;}
+#hologram[data-voice="success"] img {animation:celebrate .65s ease-out 2;}
+#hologram[data-voice="error"] img {animation:shake .4s ease-in-out 2;}
+.voice-indicator {position:absolute; bottom:5%; left:50%; translate:-50% 0; width:9px; height:9px; border-radius:50%; background:#35404a;}
+#hologram[data-voice="listening"] .voice-indicator, #hologram[data-voice="wake_detected"] .voice-indicator {background:#67e8f9; transform:scale(calc(1 + var(--voice-level,0)*4));}
+#hologram[data-voice="processing"] .voice-indicator,#hologram[data-voice="executing"] .voice-indicator {background:#f3cb67;}
+#hologram[data-voice="speaking"] .voice-indicator,#hologram[data-voice="success"] .voice-indicator {background:#81efd1;}
+#hologram[data-voice="error"] .voice-indicator {background:#ff7777;}
+#voice-init {position:absolute; bottom:10%; left:50%; translate:-50% 0; z-index:2;}
+@keyframes float {50%{transform:translateY(-2%) scale(1.018)}}
+@keyframes greet {25%{transform:rotate(-5deg) translateY(-3%)} 75%{transform:rotate(5deg) translateY(-3%)}}
+@keyframes listen {50%{transform:scale(1.04) rotate(-2deg)}}
+@keyframes think {50%{transform:rotate(3deg) translateY(-1%)}}
+@keyframes scan {50%{transform:translateY(-3%);filter:brightness(1.2)}}
+@keyframes speak {50%{transform:scale(1.025) translateY(-1%)}}
+@keyframes celebrate {50%{transform:translateY(-9%) scale(1.04)}}
+@keyframes shake {25%{transform:translateX(-3%)}75%{transform:translateX(3%)}}
+@media(prefers-reduced-motion:reduce){#hologram .view img {animation:none!important}}

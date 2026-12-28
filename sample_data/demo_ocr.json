@@ -1,0 +1,182 @@
+[
+  {
+    "text": "SAFESHARE Al",
+    "box": [
+      31,
+      35,
+      267,
+      73
+    ],
+    "confidence": 0.9359539093124567,
+    "normalized_text": "SAFESHARE Al",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "enhanced"
+  },
+  {
+    "text": "SYNTHETIC",
+    "box": [
+      319,
+      35,
+      499,
+      73
+    ],
+    "confidence": 0.9890456448009242,
+    "normalized_text": "SYNTHETIC",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "enhanced"
+  },
+  {
+    "text": "SAFESHARE",
+    "box": [
+      31,
+      37,
+      224,
+      73
+    ],
+    "confidence": 0.6460320782331405,
+    "normalized_text": "SAFESHARE",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "original"
+  },
+  {
+    "text": "DEMO",
+    "box": [
+      508,
+      37,
+      606,
+      73
+    ],
+    "confidence": 0.6756517089048488,
+    "normalized_text": "DEMO",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "original"
+  },
+  {
+    "text": "٥٤٥0",
+    "box": [
+      508,
+      37,
+      606,
+      73
+    ],
+    "confidence": 0.5103873014450073,
+    "normalized_text": "5450",
+    "review_required": true,
+    "auto_eligible": false,
+    "ocr_source": "numeric_unconfirmed",
+    "image_pass": "enhanced"
+  },
+  {
+    "text": "Al",
+    "box": [
+      234,
+      38,
+      267,
+      71
+    ],
+    "confidence": 0.7428088663386008,
+    "normalized_text": "Al",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "original"
+  },
+  {
+    "text": "Nome:",
+    "box": [
+      39,
+      127,
+      169,
+      168
+    ],
+    "confidence": 0.7444236843111136,
+    "normalized_text": "Nome:",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "enhanced"
+  },
+  {
+    "text": "Demo",
+    "box": [
+      182,
+      127,
+      299,
+      168
+    ],
+    "confidence": 0.997285008430481,
+    "normalized_text": "Demo",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "enhanced"
+  },
+  {
+    "text": "User",
+    "box": [
+      313,
+      129,
+      407,
+      168
+    ],
+    "confidence": 0.5999419202839923,
+    "normalized_text": "User",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "original"
+  },
+  {
+    "text": "Phone: 01000000000",
+    "box": [
+      39,
+      210,
+      472,
+      253
+    ],
+    "confidence": 0.7982221676086481,
+    "normalized_text": "Phone: 01000000000",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "original"
+  },
+  {
+    "text": "City:",
+    "box": [
+      30,
+      289,
+      134,
+      350
+    ],
+    "confidence": 0.9986204925666432,
+    "normalized_text": "City:",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "enhanced"
+  },
+  {
+    "text": "Coiro",
+    "box": [
+      141,
+      297,
+      248,
+      339
+    ],
+    "confidence": 0.7148183779979137,
+    "normalized_text": "Coiro",
+    "review_required": false,
+    "auto_eligible": true,
+    "ocr_source": "text",
+    "image_pass": "enhanced"
+  }
+]
